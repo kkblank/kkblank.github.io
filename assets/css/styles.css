@@ -115,20 +115,6 @@ a:hover {
   box-shadow: var(--shadow-hover);
 }
 
-.card-title {
-  font-size: 1.25rem;
-  font-weight: 600;
-  margin-bottom: 0.75rem;
-}
-
-.card-title a {
-  color: var(--text);
-}
-
-.card-title a:hover {
-  color: var(--primary);
-}
-
 /* ========== Hero Section (Home) ========== */
 .hero {
   text-align: center;
@@ -214,8 +200,167 @@ a:hover {
 }
 
 /* ========== About Page ========== */
+.about-page .container {
+  max-width: 1400px;
+}
+
+.about-layout {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.about-sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  position: sticky;
+  top: calc(var(--nav-height) + 1rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.about-intro {
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+.about-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4a6cf7, #7b5cf0);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 0.75rem;
+  letter-spacing: 0.5px;
+}
+
+.about-intro h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.about-intro-text {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+.about-intro-tags {
+  margin: 0;
+  gap: 0.4rem;
+}
+
+.about-intro-tags .tag {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+}
+
+.about-nav {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.nav-link {
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  color: var(--text-light);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+  background: var(--bg);
+  color: var(--primary);
+}
+
+.nav-link.active {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.about-content {
+  flex: 1;
+  min-width: 0;
+  columns: 2;
+  column-gap: 1.5rem;
+}
+
+.about-content .about-section {
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+}
+
+/* ========== 学术成果表格 ========== */
+.patent-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.patent-table th {
+  background: var(--bg);
+  color: var(--text);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--bg);
+  white-space: nowrap;
+}
+
+.patent-table td {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--bg);
+  vertical-align: top;
+}
+
+.patent-table tbody tr:hover {
+  background: var(--bg);
+}
+
+.patent-status {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.patent-status.granted {
+  color: #1e9e5a;
+  background: rgba(30, 158, 90, 0.12);
+}
+
+.patent-status.published {
+  color: var(--primary);
+  background: rgba(74, 108, 247, 0.12);
+}
+
+[data-theme="dark"] .patent-table th,
+[data-theme="dark"] .patent-table td {
+  border-color: #353555;
+}
+
+@media (max-width: 600px) {
+  .patent-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
 .about-section {
   margin-bottom: 2rem;
+  scroll-margin-top: calc(var(--nav-height) + 70px);
 }
 
 .about-section h3 {
@@ -223,6 +368,59 @@ a:hover {
   font-weight: 600;
   margin-bottom: 0.75rem;
   color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.about-section h3 i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: var(--radius-sm);
+  background: rgba(74, 108, 247, 0.12);
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+/* ========== 工作经历分隔 ========== */
+.work-company {
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--bg);
+}
+
+.work-company:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.work-item {
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px dashed var(--bg);
+}
+
+.work-company > .work-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+/* ========== 个人项目分隔 ========== */
+.project-item {
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px dashed var(--bg);
+}
+
+#projects .project-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
 }
 
 /* ========== Contact Page ========== */
@@ -336,6 +534,41 @@ a:hover {
 }
 
 /* ========== Responsive ========== */
+@media (max-width: 900px) {
+  .about-layout {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .about-sidebar {
+    width: 100%;
+    position: sticky;
+    top: var(--nav-height);
+    z-index: 90;
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .about-intro {
+    display: none;
+  }
+
+  .about-nav {
+    flex: 1;
+    flex-direction: row;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .about-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .about-content {
+    columns: 1;
+  }
+}
+
 @media (max-width: 600px) {
   body {
     padding-top: 50px;
