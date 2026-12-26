@@ -399,9 +399,40 @@ a:hover {
 }
 
 .work-item {
+  position: relative;
+  padding-left: 1.2rem;
   padding-bottom: 1rem;
   margin-bottom: 1rem;
   border-bottom: 1px dashed var(--bg);
+}
+
+.work-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.45rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+/* 项目内介绍/成果自然段：空心小圆点 */
+.work-item p:not(:first-child) {
+  position: relative;
+  padding-left: 1.1rem;
+}
+
+.work-item p:not(:first-child)::before {
+  content: '';
+  position: absolute;
+  left: 0.15rem;
+  top: 0.5rem;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  border: 1.5px solid var(--text-muted);
+  background: transparent;
 }
 
 .work-company > .work-item:last-child {

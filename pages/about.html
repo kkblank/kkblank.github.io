@@ -70,30 +70,30 @@
 
         <div class="work-item" style="margin-bottom:1rem;">
           <p style="font-weight:500;">基于正样本算法的地面异物识别项目</p>
-          <p style="color:var(--text-light); font-size:0.9rem;">使用全景分割快速定位关注目标区域，结合基于 EMA 的时序特征衰减技术过滤光影误报，通过传统形态学与垂直领域微调多模态大模型结合的正样本差异对比算法，实现复杂场景下仅上报关注物体的变化区域。</p>
+          <p style="color:var(--text-light); font-size:0.9rem;">简介：使用全景分割快速定位关注目标区域，结合基于 EMA 的时序特征衰减技术过滤光影误报，通过传统形态学与垂直领域微调多模态大模型结合的正样本差异对比算法，实现复杂场景下仅上报关注物体的变化区域。</p>
           <p style="color:var(--text-light); font-size:0.9rem;">成果：在南京电科院验收测试中有效精度 91.3%，有效召回 93.7%。成功将算法迁移适配到华为推理卡 Atlas-P310，推广至江苏下属多个地市部署使用。公开一篇发明专利（第一作者）。</p>
         </div>
 
         <div class="work-item" style="margin-bottom:1rem;">
           <p style="font-weight:500;">大模型自进化调优策略研发</p>
-          <p style="color:var(--text-light); font-size:0.9rem;">针对输电巡检误报过滤场景，设计多模态大模型自进化调优框架：以「指标评测 → badcase 错误归因 → 调优调整」为闭环，自动执行提示词优化、推理参数调节、LoRA 轻量微调等全方位调优，解决大模型提示词无刻度、无法显式控制精度/召回的问题。</p>
+          <p style="color:var(--text-light); font-size:0.9rem;">简介：针对输电巡检误报过滤场景，设计多模态大模型自进化调优框架：以「指标评测 → badcase 错误归因 → 调优调整」为闭环，自动执行提示词优化、推理参数调节、LoRA 轻量微调等全方位调优，解决大模型提示词无刻度、无法显式控制精度/召回的问题。</p>
           <p style="color:var(--text-light); font-size:0.9rem;">成果：在 4889 样本真实测试集上全自动迭代 7 轮，综合得分 88.67 → 91.71，召回率 85.5% → 91.6%，产出可复用的高召回/高精度策略配置。</p>
         </div>
 
         <div class="work-item" style="margin-bottom:1rem;">
           <p style="font-weight:500;">无人机巡检缺陷识别项目</p>
-          <p style="color:var(--text-light); font-size:0.9rem;">使用基于 mmdet、grounding-dino 等框架对目标进行两阶段检测，一阶段检测大目标缺陷类型及定位小目标缺陷载体，二阶段检测小目标具体缺陷类型。</p>
+          <p style="color:var(--text-light); font-size:0.9rem;">简介：使用基于 mmdet、grounding-dino 等框架对目标进行两阶段检测，一阶段检测大目标缺陷类型及定位小目标缺陷载体，二阶段检测小目标具体缺陷类型。</p>
           <p style="color:var(--text-light); font-size:0.9rem;">成果：负责小金具与接地装置缺陷类型检测，使用 cascade-rcnn 基础模型架构结合 swint 骨干网络，训练多预测头检测模型，在缺陷测试集上达成精度召回均大于 75% 的识别性能。公开一篇发明专利（第一作者）。</p>
         </div>
 
         <div class="work-item" style="margin-bottom:1rem;">
           <p style="font-weight:500;">RAG 增强知识检索</p>
-          <p style="color:var(--text-light); font-size:0.9rem;">部署 chat、rerank、embedding 模型，基于 RAGflow 工作流调优模型参数，增强知识库向量解析与搜索，搭建前后端服务，实现企业专业知识引用问答，大模型自动根据分析建议调用算法分析接口并生成建议报告。</p>
+          <p style="color:var(--text-light); font-size:0.9rem;">简介：部署 chat、rerank、embedding 模型，基于 RAGflow 工作流调优模型参数，增强知识库向量解析与搜索，搭建前后端服务，实现企业专业知识引用问答，大模型自动根据分析建议调用算法分析接口并生成建议报告。</p>
         </div>
 
         <div class="work-item" style="margin-bottom:1rem;">
           <p style="font-weight:500;">玻璃瓶工业质检项目</p>
-          <p style="color:var(--text-light); font-size:0.9rem;">使用 yolo、opencv、resnet18 正样本算法等手段对玻瓶的各个部分进行定位检测和测量，实现使用少量训练样本检出大部分常规/非常规缺陷。</p>
+          <p style="color:var(--text-light); font-size:0.9rem;">简介：使用 yolo、opencv、resnet18 正样本算法等手段对玻瓶的各个部分进行定位检测和测量，实现使用少量训练样本检出大部分常规/非常规缺陷。</p>
           <p style="color:var(--text-light); font-size:0.9rem;">成果：主导项目开发，负责数据收集、标注，深度学习模型训练优化迭代，传统图像算法设计开发。验收成绩为平均缺陷检出率 99.5%，缺陷误检率小于 2%。</p>
         </div>
       </div>
@@ -104,7 +104,10 @@
           <span style="color:var(--text-muted); font-size:0.9rem;">2021.06 - 2024.01</span>
         </div>
         <p style="font-weight:500; color:var(--primary); margin-bottom:0.5rem;">售前技术支持工程师</p>
-        <p style="color:var(--text-light); font-size:0.9rem;">参与设计富士康等大型企业园区智能化设备定制需求对接，涉及自动报警主机、人脸识别监控、面容 RFID 身份通行门禁、智能解码投屏服务器等。参与主导比亚迪汽车连锁门店摄像机选型，枪球特殊功能程序需求定制，云平台部署调试。获得公司最佳优秀新员工荣誉奖提名。</p>
+        <div class="work-item">
+          <p style="font-weight:500;">智能楼宇</p>
+          <p style="color:var(--text-light); font-size:0.9rem;">简介：参与设计富士康等大型企业园区智能化设备定制需求对接，涉及自动报警主机、人脸识别监控、面容 RFID 身份通行门禁、智能解码投屏服务器等。参与主导比亚迪汽车连锁门店摄像机选型，枪球特殊功能程序需求定制，云平台部署调试。获得公司最佳优秀新员工荣誉奖提名。</p>
+        </div>
       </div>
     </section>
 
