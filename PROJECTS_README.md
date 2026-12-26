@@ -2,10 +2,11 @@
 
 ## 📋 项目列表
 
-当前已添加的 4 个开源项目：
+当前已添加的 5 个开源项目：
 
 | 项目名称 | 仓库链接 | 语言 | 说明 |
 |---------|---------|------|------|
+| dsh-supermemory | [GitHub](https://github.com/kkblank/dsh-supermemory) | JavaScript | 为 DeepSeek Harness（dsh）提供人设性格、用户画像与分层记忆的插件 |
 | Llamacpp-gui | [GitHub](https://github.com/kkblank/Llamacpp-gui) | Python | Llama.cpp 的图形化界面工具，简化本地大语言模型的使用体验 |
 | Automation-Toolbox | [GitHub](https://github.com/kkblank/Automation-Toolbox) | Python | 自动化工具箱，提供丰富的自动化脚本和工具，提升工作效率 |
 | MiniToolkit | [GitHub](https://github.com/kkblank/MiniToolkit) | Python | 轻量级开发工具集，包含常用开发小工具和生活实用工具 |
