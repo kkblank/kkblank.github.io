@@ -194,9 +194,11 @@
 
   </style>
 </head>
-<body>
+<body class="home-page">
   <div id="navbar"></div>
   <main class="container">
+    <div class="home-layout">
+      <aside class="home-sidebar">
     <section class="hero card">
       <img src="/assets/images/avatar.png" alt="avatar" class="hero-avatar" onerror="this.style.display='none'" />
       <h1>kkblank</h1>
@@ -222,6 +224,14 @@
         </a>
       </div>
     </section>
+
+        <nav class="home-nav card" aria-label="页面目录">
+          <a href="#github-section" class="nav-link">GitHub 动态</a>
+          <a href="#projects-section" class="nav-link">开源项目</a>
+        </nav>
+      </aside>
+
+      <div class="home-content">
 
     <section class="github-section" id="github-section">
       <h2 class="section-title">
@@ -252,7 +262,7 @@
       </div>
     </section>
 
-    <section class="projects-section">
+    <section class="projects-section" id="projects-section">
       <h2 class="section-title">
         <i class="fa-solid fa-code-branch"></i> 开源项目
       </h2>
@@ -390,6 +400,8 @@
         </article>
       </div>
     </section>
+      </div>
+    </div>
   </main>
   <div id="footer"></div>
   <script src="/assets/js/components.js"></script>
